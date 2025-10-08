@@ -1,0 +1,130 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  border: 1px solid var(--color-border);
+  padding: 1rem 2.4rem;
+  position: sticky;
+  top: 0;
+  z-index: 10000;
+  backdrop-filter: blur(4px);
+}
+
+.headerLeft {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  cursor: pointer;
+}
+
+.headerLogo {
+  font-size: 2rem;
+  color: var(--color-primary-foreground);
+  background-color: var(--color-primary);
+  display: flex;
+  align-items: center;
+  padding: 1.1rem;
+  border-radius: 1rem;
+}
+
+.headerText {
+  color: var(--color-foreground);
+  font-size: 1.3rem;
+}
+
+@media (max-width: 48em) {
+  .headerText > p {
+    display: none;
+  }
+}
+
+.logoDescription {
+  color: var(--color-muted-foreground);
+  font-size: 1.2rem;
+  font-weight: 400;
+}
+
+.headerRight {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+}
+
+.hrBtnBox {
+  display: flex;
+  gap: 1rem;
+}
+
+.headerBtn {
+  padding: 0.8rem 1.3rem;
+  border-radius: 0.7rem;
+  border: none;
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  background-color: var(--color-card);
+  color: var(--color-muted-foreground);
+  font-size: 1.4rem;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 1.4rem;
+  transition: all 0.2s;
+}
+.headerBtn:hover {
+  transform: scale(1.02);
+  box-shadow: 0 4px 6px #0000001a;
+  color: var(--color-foreground);
+}
+.headerBtn span {
+  font-size: 1.7rem;
+}
+
+.headerBtnActive {
+  background-color: var(--color-primary);
+  color: var(--color-primary-foreground);
+  box-shadow: 0 4px 6px #0000001a;
+}
+.headerBtnActive:hover {
+  color: var(--color-primary-foreground);
+}
+
+.hrThemeIconBox {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.hrThemeBtn {
+  padding: 1rem 1.2rem;
+  border-radius: 0.7rem;
+  border: none;
+  background-color: var(--color-background);
+  font-size: 2rem;
+  color: var(--color-foreground);
+  transition: all 0.2s;
+  cursor: pointer;
+  /* border: 1px solid green; */
+}
+
+.hrThemeBtn:hover {
+  background-color: var(--color-accent);
+  color: var(--color-accent-foreground);
+}
+
+a {
+  all: unset;
+}
+
+.bigBtn {
+}
+.smallBtn {
+  display: none;
+}
+
+@media (max-width: 40em) {
+  .bigBtn {
+    display: none;
+  }
+  .smallBtn {
+    display: flex;
+  }
+}

@@ -1,0 +1,288 @@
+.topContainer {
+  padding: 1.5rem 2.5rem;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 3.3rem;
+  max-width: 129rem;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.header {
+}
+.heading {
+  margin-bottom: 1rem;
+  font-size: 4.2rem;
+  color: var(--color-foreground);
+}
+
+.headingDesc {
+  font-size: 1.7rem;
+  color: var(--color-muted-foreground);
+}
+
+.totalContainer {
+  display: flex;
+  justify-content: space-between;
+  gap: 1.52rem;
+  flex-wrap: wrap;
+}
+
+.dataBox {
+  display: flex;
+  border: 0.5px solid var(--color-border);
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--color-card);
+  padding: 2.5rem;
+  gap: 2rem;
+  border-radius: 1.3rem;
+  flex: 1;
+}
+
+@media (max-width: 64em) {
+  .dataBox {
+    flex: 1 1 calc(50% - 1.52rem); /* 2 items per row */
+  }
+}
+@media (max-width: 40em) {
+  .dataBox {
+    flex: 1 1 100%; /* 2 items per row */
+  }
+}
+
+.TableDataBox {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2.5rem;
+  gap: 2rem;
+  flex: 1;
+  border-bottom: 1px solid var(--color-border);
+}
+
+@media (max-width: 32.5em) {
+  .TableDataBox {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+  }
+}
+
+.data {
+  border: 5ps solid var(--color-border);
+  border-radius: 2rem;
+}
+
+.dataHeding {
+  font-size: 1.5rem;
+  color: var(--color-muted-foreground);
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+
+.dataNumber {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: var(--color-foreground);
+}
+
+.dataIcon {
+  color: var(--color-primary);
+  font-size: 2.5rem;
+  margin-right: 1rem;
+}
+
+.dataIconDog {
+  color: var(--color-secondary);
+}
+.dataIconCat {
+  color: var(--color-accent);
+}
+.dataIconHeart {
+  color: var(--color-primary);
+}
+
+.tableTopHeader {
+  border: 0.5px solid var(--color-border);
+  background-color: var(--color-card);
+  border-radius: 1.3rem;
+}
+
+.tableHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.tableHeadingBox {
+  font-size: 1.2rem;
+}
+.tableHeadingBox p {
+  font-size: 1.6rem;
+  margin-top: 0.5rem;
+  color: var(--color-muted-foreground);
+}
+
+.tableHeading {
+  display: flex;
+  color: var(--color-foreground);
+}
+
+.tableHeadingIcon {
+  display: flex;
+  align-items: center;
+  /* border: 2px solid red; */
+  margin-right: 0.8rem;
+  color: var(--color-primary);
+}
+
+.headerRightBox {
+}
+
+.headerBtn {
+  padding: 1.2rem 1.3rem;
+  border-radius: 0.7rem;
+  border: none;
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  font-size: 1.4rem;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 1.4rem;
+  transition: all 0.2s;
+
+  background-color: var(--color-primary);
+  color: var(--color-primary-foreground);
+  box-shadow: 0 4px 6px #0000001a;
+}
+.headerBtn:hover {
+  transform: scale(1.02);
+}
+.headerBtn span {
+  font-size: 1.7rem;
+  display: flex;
+  align-items: center;
+}
+
+.RealTable {
+  /* padding: 2rem 0; */
+  /* border: 2px solid red; */
+}
+
+@media (max-width: 64em) {
+  .RealTable {
+    display: none;
+  }
+}
+
+table {
+  width: 100%;
+}
+
+th {
+  text-align: left;
+  padding: 1.5rem 2.4rem;
+  font-size: 1.5rem;
+  color: var(--color-foreground);
+}
+
+td {
+  border-bottom: 1px solid var(--color-border);
+  border-collapse: collapse;
+  text-align: left;
+  padding: 1.5rem 2.4rem;
+  font-size: 1.4rem;
+  color: var(--color-muted-foreground);
+}
+
+.tdTr:last-child td {
+  border-bottom: none;
+}
+
+.petName,
+.adopterName {
+  color: var(--color-foreground);
+  font-weight: 500;
+}
+
+.petType {
+  font-size: 1.2rem;
+  color: var(--color-primary);
+  font-weight: 500;
+}
+
+.themail {
+  padding-right: 1rem;
+}
+
+.tabCon {
+  padding: 2.5rem;
+  display: none;
+}
+
+@media (max-width: 64em) {
+  .tabCon {
+    display: block;
+  }
+}
+
+.tabCon:not(:last-child) {
+  border-bottom: 1px solid var(--color-border);
+}
+
+.tabDiv {
+  display: flex;
+  justify-content: space-between;
+}
+
+.tabLeft {
+  display: flex;
+  gap: 1rem;
+  flex-direction: column;
+}
+
+.tabLeftTop {
+}
+
+.tabHeading {
+  color: var(--color-foreground);
+  font-weight: 600;
+  font-size: 1.5rem;
+}
+
+.tabEmail {
+  font-size: 1.4rem;
+  color: var(--color-muted-foreground);
+}
+
+.leftRowPhone {
+  color: var(--color-muted-foreground);
+  font-size: 1.5rem;
+}
+
+.leftRowNameBreed {
+  display: flex;
+  align-items: center;
+  color: var(--color-foreground);
+}
+.petName {
+  font-size: 1.5rem;
+}
+.dot {
+  display: flex;
+  align-items: center;
+  font-size: 2.5rem;
+}
+.breed {
+  font-size: 1.4rem;
+}
+.rightTab {
+  font-size: 1.3rem;
+  color: var(--color-primary);
+}
