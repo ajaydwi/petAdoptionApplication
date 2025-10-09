@@ -7,6 +7,7 @@ import { GrFormAdd } from "react-icons/gr";
 import { BsDot } from "react-icons/bs";
 import { useContext } from "react";
 import { FormContext } from "../context/FormContext";
+import { Link } from "react-router";
 // import data from "../data/data";
 
 export default function DataShow() {
@@ -83,12 +84,14 @@ export default function DataShow() {
               </div>
             </div>
             <div className={`${styles.headerRightBox}`}>
-              <button className={styles.headerBtn}>
-                <span className={styles.headerBtnIcon}>
-                  <GrFormAdd />
-                </span>
-                Add New Application
-              </button>
+              <Link to="/">
+                <button className={styles.headerBtn}>
+                  <span className={styles.headerBtnIcon}>
+                    <GrFormAdd />
+                  </span>
+                  Add New Application
+                </button>
+              </Link>
             </div>
           </div>
           {/* Table */}

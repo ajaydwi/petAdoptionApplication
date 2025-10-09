@@ -3,20 +3,11 @@ import { FaRegHeart } from "react-icons/fa6";
 import { RiPagesLine } from "react-icons/ri";
 import { LuMoon } from "react-icons/lu";
 import { FiSun } from "react-icons/fi";
-import { useEffect, useState } from "react";
 import { NavLink } from "react-router";
+import useTheme from "../hooks/useTheme";
 
 export default function Header() {
-  const [theme, setTheme] = useState("light");
-
-  // Theme:- Light or Dark
-  function toggleTheme() {
-    setTheme((pre) => (pre === "light" ? "dark" : "light"));
-  }
-
-  useEffect(() => {
-    document.documentElement.setAttribute("theme", theme);
-  }, [theme]);
+  const { theme, setTheme } = useTheme();
 
   return (
     <div className={styles.header}>
@@ -83,7 +74,7 @@ export default function Header() {
           </NavLink>
         </div>
         <div className={styles.hrThemeIconBox}>
-          <button className={styles.hrThemeBtn} onClick={toggleTheme}>
+          <button className={styles.hrThemeBtn} onClick={setTheme}>
             {theme == "light" ? <LuMoon /> : <FiSun />}
           </button>
         </div>

@@ -1,9 +1,9 @@
 import { BrowserRouter, Route, Routes } from "react-router";
-import "./styles/global.css";
 import ApplicationForm from "./pages/ApplicationForm";
 import DataShow from "./pages/DataShow";
 import AppLayout from "./ui/AppLayout";
 import FormDataProvider from "./context/FormDataProvider";
+import "./styles/global.css";
 
 function App() {
   return (
